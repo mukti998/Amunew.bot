@@ -1,0 +1,2 @@
+# Amunew.bot
+Bot
